@@ -100,6 +100,14 @@ python3 -m http.server 8080
 - **Add an audio log:** edit `js/audioLogs.js` and append to `AUDIO_LOGS`.
 - **Modify the world:** customize `js/world.js` and `js/voxels.js`.
 
+### Documentation & Help
+
+- **Full manual (Getting Started → Troubleshooting):** [`docs/DOCUMENTACION.md`](docs/DOCUMENTACION.md)
+- **Interactive Help page:** <https://lott-campuzano.github.io/anaconda-quest-y2k/ayuda.html>
+- **Contact (only official channels):**
+  - Open a GitHub Issue: <https://github.com/Lott-Campuzano/anaconda-quest-y2k/issues/new>
+  - Email: <mailto:lott-campuzano@proton.me> (`lott-campuzano@proton.me`)
+
 ### License
 
 MIT — see [LICENSE](./LICENSE).
@@ -173,6 +181,14 @@ python3 -m http.server 8080
 - **Agregar un log:** edita `js/audioLogs.js` y añade un objeto a `AUDIO_LOGS`.
 - **Cambiar el mundo:** modifica `js/world.js` y `js/voxels.js`.
 - **Ajustar dificultad/flujo:** modifica validaciones y feedback en `js/ui.js`.
+
+### Documentación y Ayuda
+
+- **Manual completo (Getting Started → Problemas y soluciones):** [`docs/DOCUMENTACION.md`](docs/DOCUMENTACION.md)
+- **Página de ayuda interactiva:** <https://lott-campuzano.github.io/anaconda-quest-y2k/ayuda.html>
+- **Contacto (únicos medios oficiales):**
+  - Abrir un Issue en GitHub: <https://github.com/Lott-Campuzano/anaconda-quest-y2k/issues/new>
+  - Correo electrónico: <mailto:lott-campuzano@proton.me> (`lott-campuzano@proton.me`)
 
 ### Licencia
 
