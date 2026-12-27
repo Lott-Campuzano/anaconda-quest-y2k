@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="icon.svg" alt="Anaconda Quest: Y2K" width="112" />
+
 # Anaconda Quest: Y2K
 
 **A Y2K 3D open-world voxel browser game in Three.js and WebGL that teaches Python fundamentals, OOP, and Anaconda through real-world decision missions.**
