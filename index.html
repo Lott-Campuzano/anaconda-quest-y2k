@@ -20,6 +20,7 @@
   <!-- viewport: hace que el canvas y la UI se adapten a la ventana -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Anaconda Quest: Y2K - Aprende Python en un mundo voxel</title>
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
 
   <!-- TailwindCSS CDN: utilidades CSS para construir la interfaz rápidamente -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -65,10 +66,13 @@
   <header class="fixed top-0 left-0 right-0 z-20 p-4 pointer-events-none">
     <div class="max-w-7xl mx-auto flex flex-col md:flex-row gap-3 justify-between">
       <!-- Bloque de identidad del juego -->
-      <div class="bg-slate-900/80 backdrop-blur border border-venom/30 rounded-xl px-4 py-3 pointer-events-auto shadow-lg">
-        <p class="text-xs tracking-[0.25em] text-venom uppercase">Viper Corp // Simulación de entrenamiento</p>
-        <h1 class="text-xl md:text-2xl font-bold">Anaconda Quest: <span class="text-venom">Y2K</span></h1>
-        <p id="hud-objective" class="text-sm text-slate-300 mt-1">Explora el mundo y encuentra tu primera misión.</p>
+      <div class="bg-slate-900/80 backdrop-blur border border-venom/30 rounded-xl px-4 py-3 pointer-events-auto shadow-lg flex items-center gap-3">
+        <img src="./icon.svg" alt="" class="w-11 h-11 shrink-0 object-contain" />
+        <div>
+          <p class="text-xs tracking-[0.25em] text-venom uppercase">Viper Corp // Simulación de entrenamiento</p>
+          <h1 class="text-xl md:text-2xl font-bold">Anaconda Quest: <span class="text-venom">Y2K</span></h1>
+          <p id="hud-objective" class="text-sm text-slate-300 mt-1">Explora el mundo y encuentra tu primera misión.</p>
+        </div>
       </div>
 
       <!-- Bloque de progreso del jugador -->
@@ -150,8 +154,13 @@
   <!-- Pantalla de inicio / historia: se muestra al cargar el juego -->
   <div id="start-screen" class="fixed inset-0 z-40 flex items-center justify-center p-4 bg-slate-950/95">
     <div class="max-w-3xl w-full bg-slate-900 border border-venom/40 rounded-2xl p-6 md:p-8 shadow-2xl">
-      <p class="text-xs tracking-[0.3em] text-venom uppercase mb-2">Viper Corp presenta</p>
-      <h2 class="text-3xl md:text-4xl font-bold mb-4">Anaconda Quest: <span class="text-venom">Y2K</span></h2>
+      <div class="flex items-center gap-4 mb-4">
+        <img src="./icon.svg" alt="Anaconda Quest: Y2K" class="w-16 h-16 shrink-0 object-contain" />
+        <div>
+          <p class="text-xs tracking-[0.3em] text-venom uppercase mb-1">Viper Corp presenta</p>
+          <h2 class="text-3xl md:text-4xl font-bold">Anaconda Quest: <span class="text-venom">Y2K</span></h2>
+        </div>
+      </div>
       <div class="space-y-3 text-slate-300 text-sm md:text-base leading-relaxed">
         <p>
           Cuando eras niño viste <strong class="text-white">"Anaconda"</strong>, una película donde un desarrollador
