@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ayuda y solución de problemas · Anaconda Quest Y2K</title>
+  <meta name="description" content="Centro de ayuda offline-safe de Anaconda Quest Y2K: controles, misiones en Viper Corp, problemas de WebGL/audio y contacto oficial.">
+  <link rel="icon" type="image/svg+xml" href="./icon.svg">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body class="aq-help-body">
+  <header class="aq-help-header">
+    <div class="aq-help-wrap aq-help-bar">
+      <a class="aq-help-brand" href="./index.html">
+        <img src="./icon.svg" alt="" width="30" height="30">
+        <span>Anaconda Quest Y2K</span>
+      </a>
+      <nav class="aq-help-nav" aria-label="Navegación">
+        <a href="./index.html">Jugar</a>
+        <a href="#primeros-pasos">Inicio</a>
+        <a href="#problemas">Problemas</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="aq-help-wrap aq-help-main">
+    <section class="aq-help-hero">
+      <p class="aq-help-kicker">Autoservicio · Viper Corp · WebGL / Three.js</p>
+      <h1>Ayuda y solución de problemas</h1>
+      <p class="aq-help-lead">Todo lo que necesitas para arrancar el juego en local, dominar los controles, resolver fallos de WebGL o audio y contactar por los únicos canales oficiales.</p>
+      <div class="aq-help-pills">
+        <a href="#primeros-pasos">Primeros pasos</a>
+        <a href="#controles">Controles</a>
+        <a href="#problemas">Problemas y soluciones</a>
+        <a href="#contacto">Contacto oficial</a>
+        <a href="https://github.com/Lott-Campuzano/anaconda-quest-y2k/blob/main/docs/DOCUMENTACION.md" target="_blank" rel="noopener noreferrer">Manual completo ↗</a>
+      </div>
+    </section>
+
+    <section class="aq-help-section" id="primeros-pasos">
+      <h2>Primeros pasos (Getting Started)</h2>
+      <pre class="aq-help-code"><code>git clone https://github.com/Lott-Campuzano/anaconda-quest-y2k.git
+cd anaconda-quest-y2k
+python3 -m http.server 8080
+# Abre http://localhost:8080</code></pre>
+    </section>
+
+    <section class="aq-help-section" id="controles">
+      <h2>Controles</h2>
+      <div class="aq-help-controls">
+        <div><span class="kbd">W A S D</span> / <span class="kbd">↑ ↓ ← →</span> — Mover</div>
+        <div><span class="kbd">Ratón</span> — Rotar cámara (clic en canvas)</div>
+        <div><span class="kbd">Shift</span> — Correr</div>
+        <div><span class="kbd">E</span> — Interactuar con misión / nota</div>
+        <div><span class="kbd">M</span> — Abrir o cerrar diario</div>
+        <div><span class="kbd">Esc</span> — Soltar cursor</div>
+      </div>
+    </section>
+
+    <section class="aq-help-section" id="problemas">
+      <h2>Problemas comunes y soluciones</h2>
+      <div class="aq-help-toolbar">
+        <label class="aq-sr-only" for="help-filter">Filtrar problemas</label>
+        <input id="help-filter" class="aq-help-search" type="search" placeholder="Filtrar: file://, ratón, audio, WebGL, CDN, reiniciar…" autocomplete="off">
+        <button id="help-clear" class="aq-help-btn" type="button">Limpiar</button>
+        <p id="help-count" class="aq-help-count" aria-live="polite">6 soluciones disponibles</p>
+      </div>
+      <div class="aq-help-list">
+        <details class="aq-help-item" data-help-item open>
+          <summary>Pantalla negra o error CORS al abrir con <code>file://</code></summary>
+          <div class="aq-help-item-body"><p>Los módulos ES requieren servidor HTTP. Ejecuta <code>python3 -m http.server 8080</code> y abre <code>http://localhost:8080</code>.</p></div>
+        </details>
+        <details class="aq-help-item" data-help-item>
+          <summary>El ratón no gira la cámara</summary>
+          <div class="aq-help-item-body"><p>Cierra cualquier modal o diario (<code>M</code>) y haz clic dentro del lienzo 3D para activar <em>pointer lock</em>.</p></div>
+        </details>
+        <details class="aq-help-item" data-help-item>
+          <summary>Las notas de audio no suenan</summary>
+          <div class="aq-help-item-body"><p>Revisa que la síntesis de voz (Web Speech API) esté disponible en tu navegador (Chrome/Edge) y el volumen del sistema. También puedes leer cada nota en el diario (<code>M</code>).</p></div>
+        </details>
+        <details class="aq-help-item" data-help-item>
+          <summary>Error de WebGL o bajos FPS</summary>
+          <div class="aq-help-item-body"><p>Activa la aceleración por hardware en tu navegador, cierra pestañas pesadas y recarga la página.</p></div>
+        </details>
+        <details class="aq-help-item" data-help-item>
+          <summary>No cargan Three.js ni Tailwind en el juego</summary>
+          <div class="aq-help-item-body"><p>Comprueba tu conexión a internet y que no haya un bloqueador impidiendo la carga de CDNs en el sitio.</p></div>
+        </details>
+        <details class="aq-help-item" data-help-item>
+          <summary>Quiero reiniciar las misiones desde cero</summary>
+          <div class="aq-help-item-body"><p>Recarga la pestaña (<code>F5</code> / <code>Cmd+R</code>) para reiniciar el campus y las misiones de Viper Corp.</p></div>
+        </details>
+      </div>
+      <p id="help-empty" class="aq-help-empty" hidden>No hay coincidencias con ese filtro. Prueba otra palabra clave o abre un Issue en GitHub.</p>
+    </section>
+
+    <section class="aq-help-section" id="contacto">
+      <h2>Contacto oficial</h2>
+      <p class="aq-help-muted">Los únicos medios de contacto oficiales de Anaconda Quest Y2K son GitHub Issues y correo electrónico.</p>
+      <div class="aq-help-contact-grid">
+        <article class="aq-help-card">
+          <h3>Abrir un Issue en GitHub</h3>
+          <p>Reporta bugs del mapa, misiones o cámara. Incluye navegador, sistema operativo y error de consola (<code>F12</code>).</p>
+          <a class="aq-help-cta" href="https://github.com/Lott-Campuzano/anaconda-quest-y2k/issues/new" target="_blank" rel="noopener noreferrer">Abrir Issue ↗</a>
+        </article>
+        <article class="aq-help-card">
+          <h3>Escribir por correo</h3>
+          <p>Contacto directo para consultas privadas sobre el proyecto.</p>
+          <a class="aq-help-cta aq-help-cta--ghost" href="mailto:lott-campuzano@proton.me?subject=%5Banaconda-quest-y2k%5D%20Ayuda">lott-campuzano@proton.me</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="aq-help-footer">
+    <div class="aq-help-wrap aq-help-footer-inner">
+      <div class="aq-help-footer-links">
+        <a href="./index.html">Jugar</a>
+        <a href="./ayuda.html" aria-current="page">Ayuda</a>
+        <a href="https://github.com/Lott-Campuzano/anaconda-quest-y2k/issues/new" target="_blank" rel="noopener noreferrer">Abrir Issue ↗</a>
+        <a href="mailto:lott-campuzano@proton.me">lott-campuzano@proton.me</a>
+      </div>
+      <p>Hecho con &lt;3 por <a href="https://lott-campuzano.vercel.app/" target="_blank" rel="noopener noreferrer">Lott Campuzano</a></p>
+    </div>
+  </footer>
+
+  <script src="./js/help.js" defer></script>
+</body>
+</html>
